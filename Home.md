@@ -1,1 +1,1 @@
-Welcome to the ldds wiki!
+Collection of notes from weekly meetings or other notes for LDDS devel project. 
