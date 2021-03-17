@@ -6,13 +6,11 @@
 * Schedule a 3-5 day sprint event with the whole group for continuous feedback and modifications to the code. Date: mid to late March.
 
 
-CODE SPRINT
-===========
-
-* NOTE: Go through JOSS review checklist before submission https://joss.readthedocs.io/en/latest/review_checklist.html
-
+## CODE SPRINT
 
 * 4hrs, 5 days. Weekend in between. 
+
+### March 2021
 
 23 (Morning, 9.30am), 
 24(Afternoon, 1.30pm)
