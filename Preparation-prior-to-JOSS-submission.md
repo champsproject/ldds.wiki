@@ -12,11 +12,11 @@
 
 ### March 2021
 
-23 (Morning, 9.30am), 
-24(Afternoon, 1.30pm)
-25 (Morning, 9.30am)
-30 (Morning, 9.30am)
-31 (Afternoon, 1.30pm)
+* 23 (Morning, 9.30am), 
+* 24(Afternoon, 1.30pm)
+* 25 (Morning, 9.30am)
+* 30 (Morning, 9.30am)
+* 31 (Afternoon, 1.30pm)
 
 30min  before, 30 mins by the end. Make list of objectives updated daily. PROCEDURE. 
 Split into teams to work on tasks. TESTING, DOCUMENTATION, ARTICLE WRITING - JOSS SUBMISSION (Purpose of sprint)
