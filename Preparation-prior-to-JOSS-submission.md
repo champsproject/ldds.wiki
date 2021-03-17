@@ -11,11 +11,11 @@
 
 ### March 2021
 
-23 (Morning, 9.30am), 
-24(Afternoon, 1.30pm)
-25 (Morning, 9.30am)
-30 (Morning, 9.30am)
-31 (Afternoon, 1.30pm)
+* 23 (Morning, 9.30am), 
+* 24(Afternoon, 1.30pm)
+* 25 (Morning, 9.30am)
+* 30 (Morning, 9.30am)
+* 31 (Afternoon, 1.30pm)
 
 ### Outline
 
