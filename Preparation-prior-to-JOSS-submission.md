@@ -46,11 +46,13 @@ Slack or Teams. CHANNEL OF COMMUNICATION.
 
 30min  before, 30 mins by the end. 
 
-Make list of objectives updated daily. PROCEDURE. 
+Make a list of objectives updated daily. PROCEDURE. 
 
 Split into teams to work on tasks. TESTING, DOCUMENTATION, ARTICLE WRITING - JOSS SUBMISSION (Purpose of sprint)
 
-Slack or Teams. CHANNEL OF COMMUNICATION.
+### CHANNEL OF COMMUNICATION.
+
+Microsoft Teams. Stay live for the 4-hr duration, available for discussions, questions, updates.
 
 
 * NOTE: Go through JOSS review checklist before submission https://joss.readthedocs.io/en/latest/review_checklist.html
