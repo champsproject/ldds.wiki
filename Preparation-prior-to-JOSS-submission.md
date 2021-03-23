@@ -32,7 +32,7 @@ Microsoft Teams. Stay live for the 4-hr duration, available for discussions, que
 
 * NOTE: Go through JOSS review checklist before submission https://joss.readthedocs.io/en/latest/review_checklist.html
 
-The objective of the code (to be emphasised)
+__NOTES__
 
-Software produced for reproducibility of published results by members of the CHAMPS group. 
+* The objective of the code (to be emphasised): Software produced for reproducibility of published results by members of the CHAMPS group. 
 
